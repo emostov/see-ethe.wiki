@@ -4,8 +4,8 @@ See The Ethe, an Etherscan clone, is a blockchain explorer that provides rich da
 
 # SeeEthe Design Documents
 
-* [MVP list](https://github.com/emostov/etherscan-clone/wiki/MVPs)
-* [Schema](https://github.com/emostov/etherscan-clone/wiki/Schema)
-* [Sample State](https://github.com/emostov/etherscan-clone/wiki/Sample-State)
-* [Frontend routes and components](https://github.com/emostov/etherscan-clone/wiki/Frontend-routes-and-components)
-* [Backend routes](https://github.com/emostov/etherscan-clone/wiki/Backend-routes)
+* [MVP list](https://github.com/emostov/see-ethe/wiki/MVPs)
+* [Schema](https://github.com/emostov/see-ethe/wiki/Schema)
+* [Sample State](https://github.com/emostov/see-ethe/wiki/Sample-State)
+* [Frontend routes and components](https://github.com/emostov/see-ethe/wiki/Frontend-routes-and-components)
+* [Backend routes](https://github.com/emostov/see-ethe/wiki/Backend-routes)
