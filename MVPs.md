@@ -20,7 +20,22 @@ also allow direct interaction with read and write functions of smart contracts.
 * Latest transaction feed
 * See appendix A for more details
 
-#### 3. Account Show Page (3 days)
+#### 3. Block Show Page (1 day)
+* Overview
+* Comments
+* Optional:
+    * Click through to transaction feed and internal transactions feed
+* See appendix B for more details
+
+#### 4. Search Bar (0.5 Day)
+
+#### 5. wEth Contract Interaction (3 days)
+* Full read functionality
+* Full write functionality
+* Contract source code, abi code
+* Contract transactions
+
+#### 6. Account Show Page (3 days)
 
 * Overview including total balance
 * Logged in user can add/update/drop name tag
@@ -40,7 +55,7 @@ also allow direct interaction with read and write functions of smart contracts.
   * Token Value with dropdown listing each token and value
 * See appendix D for more details
 
-#### 4. Transaction Show Page (2 days)
+#### 7. Transaction Show Page (2 days)
 
 * Logged in user can add/update/drop name tag
 * Logged in user can add/drop to watch list
@@ -52,21 +67,9 @@ also allow direct interaction with read and write functions of smart contracts.
 * State Changes
 * See appendix C for more details
 
-#### 5. Block Show Page (1 day)
+#### 8. Hosting On Heroku (1 day)
 
-* Overview
-* Comments
-* Optional:
-    * Click through to transaction feed and internal transactions feed
-* See appendix B for more details
-
-#### 6. Hosting On Heroku (1 day)
-
-#### 7. Production README (0.5 day)
-
-#### 8. Search Bar (0.5 Day)
-
-* Goes directly to relevant page or says not found
+#### 9. Production README (0.5 day)
 
 ## Appendix
 
